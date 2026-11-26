@@ -5,16 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Admin Dashboard - Pengelolaan Villa</title>
   <link rel="stylesheet" href="admin.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
   <div class="admin-wrapper">
-    <!-- SIDEBAR -->
+
+    <!-- ==================== SIDEBAR NAVIGASI ==================== -->
     <aside class="sidebar">
       <div class="sidebar-brand">
         <h2>VillaAdmin</h2>
         <span class="badge-role">Administrator</span>
       </div>
 
+      <!-- Menu Pilihan Admin -->
       <nav class="sidebar-menu">
         <a href="#overview" class="menu-item active" data-view="overview">
           <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
@@ -38,6 +43,7 @@
         </a>
       </nav>
 
+      <!-- Tombol Kembali ke Website Publik -->
       <div class="sidebar-footer">
         <a href="index.html" class="btn-back-home">
           <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
@@ -46,9 +52,10 @@
       </div>
     </aside>
 
-    <!-- MAIN CONTENT -->
+    <!-- ==================== KONTEN UTAMA ==================== -->
     <main class="main-content">
-      <!-- TOPBAR -->
+      
+      <!-- Topbar Header -->
       <header class="topbar">
         <div class="topbar-left">
           <button id="menu-toggle" class="btn-toggle" aria-label="Toggle Menu">
@@ -64,11 +71,12 @@
         </div>
       </header>
 
-      <!-- VIEW CONTAINERS -->
+      <!-- Wadah Konten Setiap Tab -->
       <div class="content-body">
         
-        <!-- 1. VIEW DASHBOARD / OVERVIEW -->
+        <!-- ==================== 1. VIEW DASHBOARD / OVERVIEW ==================== -->
         <section id="view-overview" class="view-section active">
+          <!-- Kartu Statistik Utama -->
           <div class="stats-grid">
             <div class="stat-card">
               <div class="stat-info">
@@ -100,6 +108,7 @@
             </div>
           </div>
 
+          <!-- Tabel Booking Terbaru -->
           <div class="dashboard-tables">
             <div class="panel">
               <div class="panel-header">
@@ -124,7 +133,7 @@
           </div>
         </section>
 
-        <!-- 2. VIEW DATA VILLA -->
+        <!-- ==================== 2. VIEW DATA VILLA ==================== -->
         <section id="view-villa" class="view-section">
           <div class="section-toolbar">
             <div class="search-box">
@@ -153,7 +162,7 @@
           </div>
         </section>
 
-        <!-- 3. VIEW DATA USER -->
+        <!-- ==================== 3. VIEW DATA USER ==================== -->
         <section id="view-user" class="view-section">
           <div class="section-toolbar">
             <div class="search-box">
@@ -181,7 +190,7 @@
           </div>
         </section>
 
-        <!-- 4. VIEW DATA BOOKING -->
+        <!-- ==================== 4. VIEW DATA BOOKING ==================== -->
         <section id="view-booking" class="view-section">
           <div class="section-toolbar">
             <div class="search-box">
@@ -218,7 +227,7 @@
           </div>
         </section>
 
-        <!-- 5. VIEW DATA LAPORAN -->
+        <!-- ==================== 5. VIEW DATA LAPORAN ==================== -->
         <section id="view-laporan" class="view-section">
           <div class="section-toolbar print-hide">
             <div class="date-filter">
@@ -235,6 +244,7 @@
             </button>
           </div>
 
+          <!-- Area Cetak Laporan -->
           <div class="panel laporan-print-area">
             <div class="laporan-header">
               <h2>Laporan Transaksi & Pendapatan Villa</h2>
@@ -278,7 +288,7 @@
     </main>
   </div>
 
-  <!-- MODAL VILLA -->
+  <!-- ==================== MODAL TAMBAH / EDIT VILLA ==================== -->
   <div id="modal-villa" class="modal">
     <div class="modal-content">
       <div class="modal-header">
@@ -327,7 +337,7 @@
     </div>
   </div>
 
-  <!-- MODAL USER -->
+  <!-- ==================== MODAL TAMBAH / EDIT USER ==================== -->
   <div id="modal-user" class="modal">
     <div class="modal-content">
       <div class="modal-header">
@@ -372,7 +382,7 @@
     </div>
   </div>
 
-  <!-- MODAL UPDATE STATUS BOOKING -->
+  <!-- ==================== MODAL UBAH STATUS BOOKING ==================== -->
   <div id="modal-booking" class="modal">
     <div class="modal-content">
       <div class="modal-header">
@@ -399,6 +409,7 @@
     </div>
   </div>
 
+  <!-- Script Logika Admin -->
   <script src="admin.js"></script>
 </body>
 </html>
