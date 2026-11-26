@@ -198,29 +198,6 @@ h3 {
   border-radius: var(--radius);
   padding: 24px;
 }
-.isian {
-  display: block;
-  width: 100%;
-  padding: 14px 16px;
-  border: 1px solid var(--garis);
-  border-radius: 12px;
-  background: var(--tipis);
-  font: inherit;
-  margin: 6px 0 18px;
-}
-.isian:focus {
-  outline: 2px solid var(--teal);
-  background: #fff;
-}
-.badge {
-  display: inline-block;
-  padding: 4px 12px;
-  border-radius: 99px;
-  background: var(--tipis);
-  color: var(--teal);
-  font-size: 12px;
-  font-weight: 700;
-}
 
 /* ===== TAB & NOMOR HALAMAN ===== */
 .paging {
@@ -255,72 +232,108 @@ h3 {
   color: #fff;
 }
 
-/* CSS khusus Semua Ulasan */
+/* ===== KHUSUS ULASAN ===== */
+.sempit {
+  max-width: 800px;
+}
+.kembali {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: var(--redup);
+  font-size: 14px;
+}
+.kembali:hover {
+  color: var(--teal);
+}
 .kepala {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin: 20px 0 32px;
+  gap: 16px;
+  margin-bottom: 24px;
 }
-.skor {
+.ringkasan {
   display: grid;
-  grid-template-columns: 1fr 1.5fr 1fr;
-  gap: 40px;
+  grid-template-columns: 180px 1fr;
+  gap: 32px;
+  align-items: center;
+  margin-bottom: 8px;
 }
-.angka {
+.skor strong {
+  display: block;
   font-size: 48px;
-  font-weight: 800;
-  color: var(--teal);
+  line-height: 1;
 }
-.angka small {
-  font-size: 16px;
-  color: var(--redup);
+.skor .sub {
+  display: block;
 }
 .bintang {
-  color: var(--teal);
+  color: #f5b301;
+  letter-spacing: 2px;
 }
-.kat {
+.baris-sebaran {
   display: grid;
-  grid-template-columns: 1fr auto;
-  font-size: 14px;
-  margin-top: 12px;
-}
-.kat progress {
-  grid-column: span 2;
-  width: 100%;
-  height: 6px;
-  accent-color: var(--teal);
-}
-.filter {
-  display: flex;
-  gap: 16px;
+  grid-template-columns: 36px 1fr 32px;
+  gap: 12px;
   align-items: center;
-  margin: 32px 0 16px;
+  margin: 4px 0;
+  font-size: 14px;
 }
-.filter .isian {
-  margin: 0;
+.baris-sebaran progress {
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border: 0;
+  border-radius: 99px;
+  background: var(--tipis);
+}
+.baris-sebaran progress::-webkit-progress-bar {
+  border-radius: 99px;
+  background: var(--tipis);
+}
+.baris-sebaran progress::-webkit-progress-value {
+  border-radius: 99px;
+  background: var(--teal);
+}
+.baris-sebaran progress::-moz-progress-bar {
+  border-radius: 99px;
+  background: var(--teal);
 }
 .ulasan {
-  margin-bottom: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--garis);
 }
-.ulasan h3 {
-  margin: 8px 0;
-}
-.baris-ulasan {
+.atas {
   display: flex;
-  gap: 8px;
   align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
 }
-.baris-ulasan .bintang {
+.atas b,
+.atas .sub {
+  display: block;
+  margin: 0;
+}
+.atas .bintang {
   margin-left: auto;
 }
-@media (max-width: 800px) {
-  .skor {
+.avatar {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--tipis);
+  font-size: 14px;
+  font-weight: 700;
+}
+@media (max-width: 600px) {
+  .ringkasan {
     grid-template-columns: 1fr;
   }
   .kepala {
     flex-direction: column;
     align-items: flex-start;
-    gap: 12px;
   }
 }
