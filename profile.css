@@ -79,7 +79,7 @@ h3 {
   }
 }
 
-/* ===== NAVBAR ===== */
+/* NAVBAR */
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -91,6 +91,7 @@ h3 {
   top: 0;
   z-index: 50;
   transition: background .3s;
+  position: sticky;
 }
 .logo {
   font-weight: 800;

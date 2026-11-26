@@ -131,7 +131,7 @@ h3 {
   }
 }
 
-/* ===== FOOTER ===== */
+/*FOOTER*/
 .footer {
   background: var(--teal);
   color: #fff;
@@ -185,6 +185,7 @@ h3 {
   text-align: center;
   cursor: pointer;
   transition: .25s;
+  position: sticky;
 }
 .tombol:hover {
   background: #fff;
