@@ -250,37 +250,6 @@ h3 {
 }
 
 /* CSS khusus Disukai */
-.bar-interaktif {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 16px;
-  margin: 20px 0;
-  padding: 16px 20px;
-  background: var(--tipis);
-  border-radius: var(--radius);
-  border: 1px solid var(--garis);
-}
-.input-cari-villa {
-  flex: 1;
-  min-width: 240px;
-  padding: 10px 16px;
-  border: 1px solid var(--garis);
-  border-radius: 999px;
-  background: #fff;
-  color: var(--teal);
-  outline: none;
-}
-.input-cari-villa:focus {
-  border-color: var(--teal);
-}
-.ringkasan-box {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--teal);
-}
-
 /* Grid & Kartu Villa */
 .grid-villa {
   display: grid;
