@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Disukai - Halaman 2 | Nyamanin</title>
+  <link rel="stylesheet" href="disukai.css">
+</head>
+<body>
+
+  <!--HEADER & NAVBAR-->
+  <header class="navbar">
+    <a class="logo" href="index.html">nyamanin.com</a>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="disukai.html" class="aktif">Disukai</a>
+      <a href="riwayat.html">Riwayat</a>
+      <a href="tentang-kami.html">Tentang Kami</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+  </header>
+
+  <!-- ==================== KONTEN VILLA DISUKAI ==================== -->
+  <main class="wadah">
+    <h1>Villa Disukai</h1>
+    <p class="sub">Menampilkan seluruh koleksi villa favorit pilihan Anda (Halaman 2)</p>
+
+    <!-- Bar Interaktif: Pencarian & Ringkasan Data -->
+    <div class="bar-interaktif">
+      <input type="text" id="input-cari" class="input-cari-villa" placeholder="🔍 Cari villa atau lokasi yang disukai...">
+      <div id="info-ringkasan" class="ringkasan-box">Menampilkan 3 villa disukai</div>
+    </div>
+
+    <!-- 4 Tab Filter Waktu -->
+    <nav class="tab">
+      <a class="aktif" href="disukai.html">Semua</a>
+      <a href="disukai-minggu-ini.html">Minggu ini</a>
+      <a href="disukai-minggu-lalu.html">Minggu lalu</a>
+      <a href="disukai-bulan-lalu.html">Bulan Lalu</a>
+    </nav>
+
+    <!-- Grid Kartu Villa Disukai -->
+    <div id="daftar-villa" class="grid-villa">
+
+      <!-- Kartu 1 -->
+      <article class="kartu-villa">
+        <div class="foto-villa">
+          <img src="imghp/gambar5.jpg" alt="Villa Danau Asri">
+          <span class="label">Paling Disukai</span>
+          <button class="tombol-hapus" title="Hapus dari disukai" data-id="5">✕</button>
+          <span class="rating">★ 4.85 (39)</span>
+        </div>
+        <div class="isi-villa">
+          <p class="lokasi">📍 Bedugul, Bali</p>
+          <h3>Villa Danau Asri</h3>
+          <div class="tag-wadah">
+            <span class="tag">3 Kamar</span>
+            <span class="tag">Pemandangan Danau</span>
+          </div>
+          <div class="harga-baris">
+            <span class="harga">Rp 1.950.000 <small>/ malam</small></span>
+            <a class="lihat" href="detail-villa.html">Lihat Detail</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Kartu 2 -->
+      <article class="kartu-villa">
+        <div class="foto-villa">
+          <img src="imghp/gambar6.jpg" alt="Villa Bukit Bintang Dago">
+          <span class="label">Favorit</span>
+          <button class="tombol-hapus" title="Hapus dari disukai" data-id="6">✕</button>
+          <span class="rating">★ 4.90 (51)</span>
+        </div>
+        <div class="isi-villa">
+          <p class="lokasi">📍 Dago, Bandung</p>
+          <h3>Villa Bukit Bintang Dago</h3>
+          <div class="tag-wadah">
+            <span class="tag">3 Kamar</span>
+            <span class="tag">Infinity Pool</span>
+          </div>
+          <div class="harga-baris">
+            <span class="harga">Rp 2.450.000 <small>/ malam</small></span>
+            <a class="lihat" href="detail-villa.html">Lihat Detail</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Kartu 3 -->
+      <article class="kartu-villa">
+        <div class="foto-villa">
+          <img src="imghp/gambar7.jpg" alt="Villa Seminyak Breeze">
+          <span class="label">Populer</span>
+          <button class="tombol-hapus" title="Hapus dari disukai" data-id="7">✕</button>
+          <span class="rating">★ 4.94 (73)</span>
+        </div>
+        <div class="isi-villa">
+          <p class="lokasi">📍 Seminyak, Bali</p>
+          <h3>Villa Seminyak Breeze</h3>
+          <div class="tag-wadah">
+            <span class="tag">2 Kamar</span>
+            <span class="tag">Dekat Pantai</span>
+          </div>
+          <div class="harga-baris">
+            <span class="harga">Rp 2.800.000 <small>/ malam</small></span>
+            <a class="lihat" href="detail-villa.html">Lihat Detail</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- State Kosong -->
+    <div id="pesan-kosong" class="kosong" style="display: none;">
+      <p class="hati-besar">♡</p>
+      <h2>Belum ada villa yang cocok</h2>
+      <p class="sub">Tidak ditemukan villa yang disukai pada kata kunci ini.</p>
+      <a class="tombol" href="index.html">Cari Villa Lain</a>
+    </div>
+
+    <!-- ==================== PAGINATION ==================== -->
+    <div class="paging">
+      <span>Menampilkan halaman <b>2</b> dari <b>4</b></span>
+      <div>
+        <a href="disukai.html">&lsaquo;</a>
+        <a href="disukai.html">1</a>
+        <a class="aktif" href="disukai-2.html">2</a>
+        <a href="disukai-3.html">3</a>
+        <a href="disukai-4.html">4</a>
+        <a href="disukai-3.html">&rsaquo;</a>
+      </div>
+      <span></span>
+    </div>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="footer-isi">
+      <div>
+        <img class="footer-logo" src="img/logo.png" alt="Logo Nyamanin">
+        <p>Selalu lengkapilah setiap momenmu bersama Nyamanin.com. Penyedia layanan persewaan villa dengan sistem dan layanan terbaik 24/7</p>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <p>(+62) 0858-9583-6445</p>
+        <p>(+62) 0895-1548-0677</p>
+        <p>nyamanin@gmail.com</p>
+      </div>
+      <div>
+        <h4>Lokasi</h4>
+        <p>JL.TANIMBAR NO 22</p>
+        <p>KASIN-KLOJEN</p>
+        <p>KOTA MALANG</p>
+      </div>
+      <div>
+        <h4>Sosial Media Kami</h4>
+        <a href="#">Instagram</a>
+        <a href="#">FaceBook</a>
+        <a href="#">TikTok</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="disukai.js"></script>
+</body>
+</html>

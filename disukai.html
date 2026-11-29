@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Disukai | Nyamanin</title>
+  <title>Disukai - Semua | Nyamanin</title>
   <link rel="stylesheet" href="disukai.css">
 </head>
 <body>
@@ -22,35 +22,133 @@
 
   <!-- ==================== KONTEN VILLA DISUKAI ==================== -->
   <main class="wadah">
-    <h1>Disukai</h1>
-    <p class="sub">Menampilkan seluruh villa yang anda sukai</p>
+    <h1>Villa Disukai</h1>
+    <p class="sub">Menampilkan seluruh koleksi villa favorit pilihan Anda (Semua)</p>
 
-    <!-- Tab Filter Waktu -->
-    <nav class="tab">
-      <a class="aktif" href="#">Minggu ini</a>
-      <a href="#">Minggu lalu</a>
-      <a href="#">Bulan Lalu</a>
-    </nav>
-
-    <!-- State Kosong (Ketika belum ada favorit) -->
-    <div class="kosong">
-      <p class="hati-besar">♡</p>
-      <h2>Belum ada villa yang disukai</h2>
-      <p class="sub">Tekan ikon hati pada villa yang kamu suka, nanti akan muncul di sini.</p>
-      <a class="tombol" href="index.html">Cari Villa</a>
+    <!-- Bar Interaktif: Pencarian & Ringkasan Data (JS DOM) -->
+    <div class="bar-interaktif">
+      <input type="text" id="input-cari" class="input-cari-villa" placeholder="🔍 Cari villa atau lokasi yang disukai...">
+      <div id="info-ringkasan" class="ringkasan-box">Menampilkan 4 villa disukai</div>
     </div>
 
-    <!-- ==================== PAGINATION ==================== -->
+    <!-- 4 Tab Filter Waktu (Pindah Halaman) -->
+    <nav class="tab">
+      <a class="aktif" href="disukai.html">Semua</a>
+      <a href="disukai-minggu-ini.html">Minggu ini</a>
+      <a href="disukai-minggu-lalu.html">Minggu lalu</a>
+      <a href="disukai-bulan-lalu.html">Bulan Lalu</a>
+    </nav>
+
+    <!-- Grid Kartu Villa Disukai -->
+    <div id="daftar-villa" class="grid-villa">
+
+      <!-- Kartu 1 -->
+      <article class="kartu-villa">
+        <div class="foto-villa">
+          <img src="imghp/gambar1.jpg" alt="Uma Serene Sanctuary Villa">
+          <span class="label">Paling Disukai</span>
+          <button class="tombol-hapus" title="Hapus dari disukai" data-id="1">✕</button>
+          <span class="rating">★ 4.96 (84)</span>
+        </div>
+        <div class="isi-villa">
+          <p class="lokasi">📍 Ubud, Bali</p>
+          <h3>Uma Serene Sanctuary Villa</h3>
+          <div class="tag-wadah">
+            <span class="tag">2 Kamar</span>
+            <span class="tag">Kolam Renang Pribadi</span>
+          </div>
+          <div class="harga-baris">
+            <span class="harga">Rp 2.150.000 <small>/ malam</small></span>
+            <a class="lihat" href="detail-villa.html">Lihat Detail</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Kartu 2 -->
+      <article class="kartu-villa">
+        <div class="foto-villa">
+          <img src="imghp/gambar2.jpg" alt="Pine Forest Nature Villa">
+          <span class="label">Favorit</span>
+          <button class="tombol-hapus" title="Hapus dari disukai" data-id="2">✕</button>
+          <span class="rating">★ 4.88 (62)</span>
+        </div>
+        <div class="isi-villa">
+          <p class="lokasi">📍 Lembang, Bandung</p>
+          <h3>Pine Forest Nature Villa</h3>
+          <div class="tag-wadah">
+            <span class="tag">3 Kamar</span>
+            <span class="tag">View Hutan Pinus</span>
+          </div>
+          <div class="harga-baris">
+            <span class="harga">Rp 1.850.000 <small>/ malam</small></span>
+            <a class="lihat" href="detail-villa.html">Lihat Detail</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Kartu 3 -->
+      <article class="kartu-villa">
+        <div class="foto-villa">
+          <img src="imghp/gambar3.jpg" alt="Batu Highland Luxury Retreat">
+          <span class="label">Populer</span>
+          <button class="tombol-hapus" title="Hapus dari disukai" data-id="3">✕</button>
+          <span class="rating">★ 4.92 (47)</span>
+        </div>
+        <div class="isi-villa">
+          <p class="lokasi">📍 Batu, Malang</p>
+          <h3>Batu Highland Luxury Retreat</h3>
+          <div class="tag-wadah">
+            <span class="tag">2 Kamar</span>
+            <span class="tag">Dekat Wisata Alam</span>
+          </div>
+          <div class="harga-baris">
+            <span class="harga">Rp 1.550.000 <small>/ malam</small></span>
+            <a class="lihat" href="detail-villa.html">Lihat Detail</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Kartu 4 -->
+      <article class="kartu-villa">
+        <div class="foto-villa">
+          <img src="imghp/gambar4.jpg" alt="Sunset View Cliff Villa">
+          <span class="label">Diskon Spesial</span>
+          <button class="tombol-hapus" title="Hapus dari disukai" data-id="4">✕</button>
+          <span class="rating">★ 4.98 (95)</span>
+        </div>
+        <div class="isi-villa">
+          <p class="lokasi">📍 Labuan Bajo, NTT</p>
+          <h3>Sunset View Cliff Villa</h3>
+          <div class="tag-wadah">
+            <span class="tag">4 Kamar</span>
+            <span class="tag">Pemandangan Laut</span>
+          </div>
+          <div class="harga-baris">
+            <span class="harga">Rp 3.200.000 <small>/ malam</small></span>
+            <a class="lihat" href="detail-villa.html">Lihat Detail</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- State Kosong (Ketika hasil pencarian nihil) -->
+    <div id="pesan-kosong" class="kosong" style="display: none;">
+      <p class="hati-besar">♡</p>
+      <h2>Belum ada villa yang cocok</h2>
+      <p class="sub">Tidak ditemukan villa yang disukai pada kata kunci ini.</p>
+      <a class="tombol" href="index.html">Cari Villa Lain</a>
+    </div>
+
+    <!-- ==================== PAGINATION (4 HALAMAN) ==================== -->
     <div class="paging">
-      <span>Menampilkan halaman <b>1</b> dari <b>5</b></span>
+      <span>Menampilkan halaman <b>1</b> dari <b>4</b></span>
       <div>
-        <a href="#">&lsaquo;</a>
-        <a class="aktif" href="#">1</a>
-        <a href="#">2</a>
-        <a href="#">3</a>
-        <a href="#">...</a>
-        <a href="#">5</a>
-        <a href="#">&rsaquo;</a>
+        <a class="aktif" href="disukai.html">1</a>
+        <a href="disukai-2.html">2</a>
+        <a href="disukai-3.html">3</a>
+        <a href="disukai-4.html">4</a>
+        <a href="disukai-2.html">&rsaquo;</a>
       </div>
       <span></span>
     </div>
@@ -84,5 +182,7 @@
     </div>
   </footer>
 
+  <!-- Script JavaScript Interaktif (Modul 9, 10, 11) -->
+  <script src="disukai.js"></script>
 </body>
 </html>

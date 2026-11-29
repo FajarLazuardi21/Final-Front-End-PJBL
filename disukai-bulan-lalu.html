@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Disukai - Bulan Lalu | Nyamanin</title>
+  <link rel="stylesheet" href="disukai.css">
+</head>
+<body>
+
+  <!--HEADER & NAVBAR-->
+  <header class="navbar">
+    <a class="logo" href="index.html">nyamanin.com</a>
+    <nav>
+      <a href="index.html">Beranda</a>
+      <a href="disukai.html" class="aktif">Disukai</a>
+      <a href="riwayat.html">Riwayat</a>
+      <a href="tentang-kami.html">Tentang Kami</a>
+      <a href="profile.html">Profile</a>
+    </nav>
+  </header>
+
+  <!-- ==================== KONTEN VILLA DISUKAI ==================== -->
+  <main class="wadah">
+    <h1>Villa Disukai</h1>
+    <p class="sub">Menampilkan villa yang Anda sukai pada Bulan Lalu</p>
+
+    <!-- Bar Interaktif: Pencarian & Ringkasan Data -->
+    <div class="bar-interaktif">
+      <input type="text" id="input-cari" class="input-cari-villa" placeholder="🔍 Cari villa atau lokasi yang disukai...">
+      <div id="info-ringkasan" class="ringkasan-box">Menampilkan 2 villa disukai</div>
+    </div>
+
+    <!-- 4 Tab Filter Waktu (Pindah Halaman) -->
+    <nav class="tab">
+      <a href="disukai.html">Semua</a>
+      <a href="disukai-minggu-ini.html">Minggu ini</a>
+      <a href="disukai-minggu-lalu.html">Minggu lalu</a>
+      <a class="aktif" href="disukai-bulan-lalu.html">Bulan Lalu</a>
+    </nav>
+
+    <!-- Grid Kartu Villa Disukai -->
+    <div id="daftar-villa" class="grid-villa">
+
+      <!-- Kartu 1 -->
+      <article class="kartu-villa">
+        <div class="foto-villa">
+          <img src="imghp/gambar4.jpg" alt="Sunset View Cliff Villa">
+          <span class="label">Diskon Spesial</span>
+          <button class="tombol-hapus" title="Hapus dari disukai" data-id="4">✕</button>
+          <span class="rating">★ 4.98 (95)</span>
+        </div>
+        <div class="isi-villa">
+          <p class="lokasi">📍 Labuan Bajo, NTT</p>
+          <h3>Sunset View Cliff Villa</h3>
+          <div class="tag-wadah">
+            <span class="tag">4 Kamar</span>
+            <span class="tag">Pemandangan Laut</span>
+          </div>
+          <div class="harga-baris">
+            <span class="harga">Rp 3.200.000 <small>/ malam</small></span>
+            <a class="lihat" href="detail-villa.html">Lihat Detail</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Kartu 2 -->
+      <article class="kartu-villa">
+        <div class="foto-villa">
+          <img src="imghp/gambar6.jpg" alt="Villa Bukit Bintang">
+          <span class="label">Rekomendasi</span>
+          <button class="tombol-hapus" title="Hapus dari disukai" data-id="6">✕</button>
+          <span class="rating">★ 4.90 (51)</span>
+        </div>
+        <div class="isi-villa">
+          <p class="lokasi">📍 Dago, Bandung</p>
+          <h3>Villa Bukit Bintang</h3>
+          <div class="tag-wadah">
+            <span class="tag">3 Kamar</span>
+            <span class="tag">Infinity Pool</span>
+          </div>
+          <div class="harga-baris">
+            <span class="harga">Rp 2.450.000 <small>/ malam</small></span>
+            <a class="lihat" href="detail-villa.html">Lihat Detail</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- State Kosong -->
+    <div id="pesan-kosong" class="kosong" style="display: none;">
+      <p class="hati-besar">♡</p>
+      <h2>Belum ada villa yang cocok</h2>
+      <p class="sub">Tidak ditemukan villa yang disukai pada kata kunci ini.</p>
+      <a class="tombol" href="index.html">Cari Villa Lain</a>
+    </div>
+
+    <!-- ==================== PAGINATION (4 HALAMAN) ==================== -->
+    <div class="paging">
+      <span>Menampilkan halaman <b>1</b> dari <b>4</b></span>
+      <div>
+        <a class="aktif" href="disukai-bulan-lalu.html">1</a>
+        <a href="disukai-2.html">2</a>
+        <a href="disukai-3.html">3</a>
+        <a href="disukai-4.html">4</a>
+        <a href="disukai-2.html">&rsaquo;</a>
+      </div>
+      <span></span>
+    </div>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="footer-isi">
+      <div>
+        <img class="footer-logo" src="img/logo.png" alt="Logo Nyamanin">
+        <p>Selalu lengkapilah setiap momenmu bersama Nyamanin.com. Penyedia layanan persewaan villa dengan sistem dan layanan terbaik 24/7</p>
+      </div>
+      <div>
+        <h4>Kontak</h4>
+        <p>(+62) 0858-9583-6445</p>
+        <p>(+62) 0895-1548-0677</p>
+        <p>nyamanin@gmail.com</p>
+      </div>
+      <div>
+        <h4>Lokasi</h4>
+        <p>JL.TANIMBAR NO 22</p>
+        <p>KASIN-KLOJEN</p>
+        <p>KOTA MALANG</p>
+      </div>
+      <div>
+        <h4>Sosial Media Kami</h4>
+        <a href="#">Instagram</a>
+        <a href="#">FaceBook</a>
+        <a href="#">TikTok</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="disukai.js"></script>
+</body>
+</html>

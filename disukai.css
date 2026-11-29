@@ -250,9 +250,182 @@ h3 {
 }
 
 /* CSS khusus Disukai */
+.bar-interaktif {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 20px 0;
+  padding: 16px 20px;
+  background: var(--tipis);
+  border-radius: var(--radius);
+  border: 1px solid var(--garis);
+}
+.input-cari-villa {
+  flex: 1;
+  min-width: 240px;
+  padding: 10px 16px;
+  border: 1px solid var(--garis);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--teal);
+  outline: none;
+}
+.input-cari-villa:focus {
+  border-color: var(--teal);
+}
+.ringkasan-box {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--teal);
+}
+
+/* Grid & Kartu Villa */
+.grid-villa {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-top: 24px;
+}
+.kartu-villa {
+  background: #fff;
+  border: 1px solid var(--garis);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: .3s;
+  display: flex;
+  flex-direction: column;
+}
+.kartu-villa:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(0,63,81,.12);
+}
+.foto-villa {
+  position: relative;
+  overflow: hidden;
+}
+.foto-villa img {
+  height: 220px;
+  width: 100%;
+  object-fit: cover;
+  transition: transform .5s;
+}
+.kartu-villa:hover .foto-villa img {
+  transform: scale(1.05);
+}
+.label {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--teal);
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 99px;
+  font-weight: 600;
+}
+.rating {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 99px;
+  color: var(--teal);
+  box-shadow: 0 2px 6px rgba(0,0,0,.1);
+}
+.tombol-hapus {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #fff;
+  color: #b91c1c;
+  border: 1px solid var(--garis);
+  font-size: 16px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: .2s;
+  box-shadow: 0 2px 6px rgba(0,0,0,.15);
+}
+.tombol-hapus:hover {
+  background: #fee2e2;
+  transform: scale(1.1);
+}
+.isi-villa {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.isi-villa h3 {
+  font-size: 18px;
+  margin-top: 4px;
+  color: var(--teal);
+}
+.lokasi {
+  color: var(--redup);
+  font-size: 14px;
+}
+.tag-wadah {
+  margin: 8px 0 16px 0;
+}
+.tag {
+  display: inline-block;
+  background: var(--tipis);
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin: 4px 4px 0 0;
+  color: var(--teal);
+}
+.harga-baris {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--garis);
+  margin-top: auto;
+  padding-top: 14px;
+}
+.harga {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--teal);
+}
+.harga small {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--redup);
+}
+.lihat {
+  padding: 8px 16px;
+  font-size: 13px;
+  border-radius: 99px;
+  background: var(--teal);
+  color: #fff;
+  font-weight: 700;
+  transition: .2s;
+  text-align: center;
+}
+.lihat:hover {
+  background: rgba(0,63,81,.85);
+}
+
+@media (max-width: 900px) {
+  .grid-villa {
+    grid-template-columns: 1fr;
+  }
+}
+
 .kosong {
   text-align: center;
-  padding: 100px 0;
+  padding: 80px 0;
   display: grid;
   justify-items: center;
   gap: 12px;
