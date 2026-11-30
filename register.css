@@ -31,22 +31,22 @@ input,button {
   color:var(--redup);
   opacity: .8;
 }
-.video-latar,.overlay-latar {
+.foto-latar,.video-latar,.overlay-latar {
   position:fixed;
-  inset: 0;
-  width: 100vw;
-  height: 100vh;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
   pointer-events:none;
 }
-.video-latar {
+.foto-latar,.video-latar {
   object-fit:cover;
   z-index:-2;
-  background:var(--teal);
 }
 .overlay-latar {
-  background:radial-gradient(circle at center,rgba(0,63,81,.4) 0%,rgba(0,25,35,.75) 100%);
-  backdrop-filter:blur(5px);
-  -webkit-backdrop-filter:blur(5px);
+  background:rgba(0,35,45,.45);
+  backdrop-filter:blur(3px);
+  -webkit-backdrop-filter:blur(3px);
   z-index:-1;
 }
 .auth-wrapper {
