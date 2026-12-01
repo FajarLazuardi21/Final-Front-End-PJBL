@@ -8,7 +8,6 @@
 </head>
 <body>
 
-  <!--navbar-->
   <header class="navbar transparan">
     <a class="logo" href="index.html">nyamanin.com</a>
     <nav>
@@ -20,7 +19,6 @@
     </nav>
   </header>
 
-  <!--slide otomatis-->
   <section class="hero slider slider-otomatis n4" aria-label="Foto villa pilihan">
     <div class="slide aktif" style="--k:0">
       <img src="imghp/gambar9.jpg" alt="Villa di tengah hutan tropis">
@@ -30,46 +28,14 @@
         <a href="detail-villa.html">Lihat villa</a>
       </div>
     </div>
-    <div class="slide" style="--k:1">
-      <img src="imghp/gambar8.jpg" alt="Kamar tidur menghadap lembah">
-      <div class="cap">
-        <b>Valley Bedroom Suite</b>
-        <span>Lembang, Bandung</span>
-        <a href="detail-villa.html">Lihat villa</a>
-      </div>
-    </div>
-    <div class="slide" style="--k:2">
-      <img src="imghp/gambar7.jpg" alt="Ruang tamu menghadap laut">
-      <div class="cap">
-        <b>Sea House Villa</b>
-        <span>Uluwatu, Bali</span>
-        <a href="detail-villa.html">Lihat villa</a>
-      </div>
-    </div>
-    <div class="slide" style="--k:3">
-      <img src="imghp/gambar6.jpg" alt="Bathtub dengan pemandangan sawah">
-      <div class="cap">
-        <b>Royal Sanctuary Villa</b>
-        <span>Ubud, Bali</span>
-        <a href="detail-villa.html">Lihat villa</a>
-      </div>
     </div>
     <div class="hero-isi">
       <h1>Menginap yang terasa seperti pulang</h1>
       <p>Villa privat pilihan di seluruh Indonesia, diperiksa langsung oleh tim kami sebelum Anda tiba.</p>
     </div>
-    <!-- Titik Indikator Slider -->
-    <div class="titik">
-      <span style="--k:0"></span>
-      <span style="--k:1"></span>
-      <span style="--k:2"></span>
-      <span style="--k:3"></span>
-    </div>
   </section>
 
-  <!--FORM FILTER & PENCARIAN-->
   <form class="cari" action="hasil-pencarian.html" method="get" onsubmit="if(this.tujuan.value) this.action='hasil-pencarian.html#' + this.tujuan.value;">
-    <!-- Pilihan Destinasi -->
     <label class="kolom">
       <small>Destinasi</small>
       <select name="tujuan">
@@ -82,19 +48,16 @@
       </select>
     </label>
 
-    <!-- Tanggal Check-in -->
     <label class="kolom">
       <small>Check-in</small>
       <input type="date" name="masuk" required>
     </label>
 
-    <!-- Tanggal Check-out -->
     <label class="kolom">
       <small>Check-out</small>
       <input type="date" name="keluar" required>
     </label>
 
-    <!-- Jumlah Tamu & Kamar -->
     <div class="kolom">
       <small>Tamu &amp; kamar</small>
       <div class="dua">
@@ -118,17 +81,14 @@
       </div>
     </div>
 
-    <!-- Tombol Kirim Form -->
     <button class="cari-kirim" type="submit">Cari villa</button>
   </form>
 
-  <!-- ==================== SEKSI PEMBUKA / TAGLINE ==================== -->
   <section class="pembuka">
     <p>Setiap villa kami datangi, kami menginap, dan baru kami tampilkan setelah benar-benar tenang.</p>
     <a href="tentang-kami.html">Baca kisah kami</a>
   </section>
 
-  <!-- ==================== DESTINASI POPULER ==================== -->
   <main class="wadah">
     <h2>Destinasi Populer</h2>
     <p class="sub">Jelajahi lokasi favorit tamu kami</p>
@@ -155,12 +115,10 @@
       </a>
     </div>
 
-    <!-- ==================== VILLA REKOMENDASI (CAROUSEL GULIR) ==================== -->
     <h2 class="judul-bagian">Villa Rekomendasi</h2>
     <p class="sub">Pilihan teratas dari tamu kami, geser ke samping untuk melihat lainnya</p>
     <div class="gulir">
       <div class="gulir-trek">
-        <!-- Kartu 1 -->
         <article class="kartu-villa" data-lokasi="Bali" style="--naik:4;--turun:6;--rat:2">
           <div class="foto-villa">
             <img src="imghp/gambar4.jpg" alt="Uma Serene Sanctuary Villa" loading="lazy">
@@ -183,7 +141,28 @@
           </div>
         </article>
 
-        <!-- Kartu 2 -->
+         <article class="kartu-villa" data-lokasi="Bali" style="--naik:4;--turun:6;--rat:2">
+          <div class="foto-villa">
+            <img src="imghp/gambar4.jpg" alt="Uma Serene Sanctuary Villa" loading="lazy">
+            <span class="label">Paling Disukai</span>
+            <label class="hati" aria-label="Simpan Uma Serene Sanctuary Villa">
+              <input type="checkbox"><span></span>
+            </label>
+            <span class="rating">★ 4.96 (84)</span>
+          </div>
+          <div class="isi-villa">
+            <p class="lokasi">Tegallalang, Ubud</p>
+            <h3>Uma Serene Sanctuary Villa</h3>
+            <span class="tag">2 Kamar Tidur</span>
+            <span class="tag">Kolam Renang Pribadi</span>
+            <span class="tag">Pemandangan Sawah</span>
+            <div class="harga-baris">
+              <span class="harga">Rp 2.150.000 <small>/ malam</small></span>
+              <a class="lihat" href="detail-villa.html">Lihat Detail</a>
+            </div>
+          </div>
+        </article>
+
         <article class="kartu-villa" data-lokasi="Bali" style="--naik:5;--turun:5;--rat:4">
           <div class="foto-villa">
             <img src="imghp/gambar2.jpg" alt="Bali Canopy House" loading="lazy">
@@ -205,7 +184,6 @@
           </div>
         </article>
 
-        <!-- Kartu 3 -->
         <article class="kartu-villa" data-lokasi="Ubud" style="--naik:8;--turun:2;--rat:5">
           <div class="foto-villa">
             <img src="imghp/gambar3.jpg" alt="Royal Sanctuary Villa" loading="lazy">
@@ -231,7 +209,6 @@
     </div>
   </main>
 
-  <!--  KEUNGGULAN LAYANAN  -->
   <section class="mengapa">
     <div class="mengapa-isi">
       <div>
@@ -255,7 +232,6 @@
     </div>
   </section>
 
-  <!--  TESTIMONI TAMU  -->
   <section class="wadah">
     <h2 class="tengah">Kata Para Tamu</h2>
   </section>
@@ -265,24 +241,8 @@
       <b>Clarissa Wiryawan</b>
       <span class="sub">Tamu di Villa Samudra, Bali</span>
     </div>
-    <div class="slide" style="--k:1">
-      <p class="kutipan">“Suasana lembah Ubud dari infinity pool sangat menenangkan. Sarapan terapung tiba tepat waktu.”</p>
-      <b>Anindya Damayanti</b>
-      <span class="sub">Jakarta, menginap Oktober 2024</span>
-    </div>
-    <div class="slide" style="--k:2">
-      <p class="kutipan">“Staf ramah, villa bersih, dan prosesnya mudah dari awal sampai check-out. Pasti kembali.”</p>
-      <b>Hariyanto</b>
-      <span class="sub">Wagir, menginap September 2024</span>
-    </div>
-    <div class="titik n3">
-      <span style="--k:0"></span>
-      <span style="--k:1"></span>
-      <span style="--k:2"></span>
-    </div>
-  </section>
+      </section>
 
-  <!-- ==================== BANNER AJAKAN / CTA ==================== -->
   <section class="wadah">
     <div class="ajakan">
       <img src="imgtk/gambar3.jpg" alt="Tempat Pelarian Sempurna">
@@ -293,7 +253,6 @@
     </div>
   </section>
 
-  <!--  FOOTER  -->
   <footer class="footer">
     <div class="footer-isi">
       <div>

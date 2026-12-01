@@ -8,7 +8,6 @@
 </head>
 <body>
 
-  <!-- ==================== HEADER & NAVBAR ==================== -->
   <header class="navbar">
     <a class="logo" href="index.html">nyamanin.com</a>
     <nav>
@@ -20,15 +19,12 @@
     </nav>
   </header>
 
-  <!-- ==================== BANNER ATAS ==================== -->
   <section class="band">
     <h1>Temukan villa pilihanmu</h1>
     <p>Atur tujuan, tanggal, dan jumlah tamu</p>
   </section>
 
-  <!-- ==================== FORM PENCARIAN & FILTER ==================== -->
   <form class="cari" action="hasil-pencarian.html" method="get">
-    <!-- Pilihan Destinasi -->
     <label class="kolom">
       <small>Destinasi</small>
       <select name="tujuan">
@@ -41,19 +37,16 @@
       </select>
     </label>
 
-    <!-- Tanggal Check-in -->
     <label class="kolom">
       <small>Check-in</small>
       <input type="date" name="masuk" required>
     </label>
 
-    <!-- Tanggal Check-out -->
     <label class="kolom">
       <small>Check-out</small>
       <input type="date" name="keluar" required>
     </label>
 
-    <!-- Tamu & Kamar -->
     <div class="kolom">
       <small>Tamu &amp; kamar</small>
       <div class="dua">
@@ -77,13 +70,10 @@
       </div>
     </div>
 
-    <!-- Tombol Submit Pencarian -->
     <button class="cari-kirim" type="submit">Cari villa</button>
   </form>
 
-  <!-- ==================== KONTEN HASIL VILLA ==================== -->
   <main class="wadah">
-    <!-- Penanda jangkar ID untuk filter destinasi CSS :target -->
     <span class="jangkar" id="semua"></span>
     <span class="jangkar" id="bali"></span>
     <span class="jangkar" id="bandung"></span>
@@ -91,13 +81,11 @@
     <span class="jangkar" id="labuan-bajo"></span>
     <span class="jangkar" id="lombok"></span>
 
-    <!-- Judul Seksi -->
     <div class="judul-hasil">
       <h2>Villa pilihan untuk Anda</h2>
       <p class="sub">Pilih destinasi atau urutkan sesuai keinginan Anda</p>
     </div>
 
-    <!-- Navigasi Chip Destinasi & Urutkan -->
     <div class="filter">
       <nav class="chip" aria-label="Filter destinasi">
         <a href="#semua">Semua</a>
@@ -108,7 +96,6 @@
         <a href="#lombok">Lombok</a>
       </nav>
 
-      <!-- Pilihan Urutkan (Sorting Radio) -->
       <div class="urut" role="radiogroup" aria-label="Urutkan">
         Urutkan
         <input type="radio" name="urut" id="u0" checked>
@@ -125,9 +112,7 @@
       </div>
     </div>
 
-    <!-- Grid Kartu Villa -->
     <div class="grid-villa">
-      <!-- 1. Bali - Uma Serene -->
       <article class="kartu-villa" data-lokasi="bali" style="--naik:4;--turun:6;--rat:2">
         <div class="foto-villa">
           <img src="imghp/gambar1.jpg" alt="Uma Serene Sanctuary Villa" loading="lazy">
@@ -150,7 +135,6 @@
         </div>
       </article>
 
-      <!-- 2. Bali - Ubud Canopy -->
       <article class="kartu-villa" data-lokasi="bali" style="--naik:5;--turun:5;--rat:4">
         <div class="foto-villa">
           <img src="imghp/gambar2.jpg" alt="Ubud Canopy House" loading="lazy">
@@ -172,7 +156,6 @@
         </div>
       </article>
 
-      <!-- 3. Bali - Royal Sanctuary -->
       <article class="kartu-villa" data-lokasi="bali" style="--naik:8;--turun:2;--rat:5">
         <div class="foto-villa">
           <img src="imghp/gambar3.jpg" alt="Royal Sanctuary Villa" loading="lazy">
@@ -195,7 +178,6 @@
         </div>
       </article>
 
-      <!-- 4. Bali - Canggu Palm -->
       <article class="kartu-villa" data-lokasi="bali" style="--naik:3;--turun:7;--rat:7">
         <div class="foto-villa">
           <img src="imghp/gambar4.jpg" alt="Canggu Palm Retreat" loading="lazy">
@@ -216,7 +198,6 @@
         </div>
       </article>
 
-      <!-- 5. Bali - Echo Beach Loft -->
       <article class="kartu-villa" data-lokasi="bali" style="--naik:2;--turun:8;--rat:9">
         <div class="foto-villa">
           <img src="imghp/gambar5.jpg" alt="Echo Beach Loft" loading="lazy">
@@ -237,7 +218,6 @@
         </div>
       </article>
 
-      <!-- 6. Bali - Seminyak Sunset -->
       <article class="kartu-villa" data-lokasi="bali" style="--naik:6;--turun:4;--rat:6">
         <div class="foto-villa">
           <img src="imghp/gambar6.jpg" alt="Seminyak Sunset Villa" loading="lazy">
@@ -259,7 +239,6 @@
         </div>
       </article>
 
-      <!-- 7. Bali - Sea House -->
       <article class="kartu-villa" data-lokasi="bali" style="--naik:7;--turun:3;--rat:1">
         <div class="foto-villa">
           <img src="imghp/gambar7.jpg" alt="Sea House Villa" loading="lazy">
@@ -281,7 +260,6 @@
         </div>
       </article>
 
-      <!-- 8. Bali - Cliffside Blue -->
       <article class="kartu-villa" data-lokasi="bali" style="--naik:9;--turun:1;--rat:3">
         <div class="foto-villa">
           <img src="imghp/gambar8.jpg" alt="Cliffside Blue Villa" loading="lazy">
@@ -302,7 +280,6 @@
         </div>
       </article>
 
-      <!-- 9. Bandung - Dago Pine Cabin -->
       <article class="kartu-villa" data-lokasi="bandung" style="--naik:1;--turun:9;--rat:8">
         <div class="foto-villa">
           <img src="imghp/gambar9.jpg" alt="Dago Pine Cabin" loading="lazy">
@@ -323,7 +300,6 @@
         </div>
       </article>
 
-      <!-- 10. Batu Malang - Villa Kusuma Hill -->
       <article class="kartu-villa" data-lokasi="batu-malang" style="--naik:2;--turun:8;--rat:7">
         <div class="foto-villa">
           <img src="destinasi/batu malang.jpg" alt="Villa Kusuma Hill" loading="lazy">
@@ -346,7 +322,6 @@
         </div>
       </article>
 
-      <!-- 11. Labuan Bajo - Komodo Cliff -->
       <article class="kartu-villa" data-lokasi="labuan-bajo" style="--naik:10;--turun:10;--rat:2">
         <div class="foto-villa">
           <img src="destinasi/labuan bajo.jpg" alt="Komodo Cliff Sanctuary" loading="lazy">
@@ -369,7 +344,6 @@
         </div>
       </article>
 
-      <!-- 12. Lombok - Rinjani Mountain -->
       <article class="kartu-villa" data-lokasi="lombok" style="--naik:4;--turun:7;--rat:6">
         <div class="foto-villa">
           <img src="destinasi/lombok.jpg" alt="Rinjani Mountain Retreat" loading="lazy">
@@ -392,7 +366,6 @@
       </article>
     </div>
 
-    <!-- PAGINATION ==================== -->
     <div class="paging">
       <span>Menampilkan halaman <b>1</b> dari <b>5</b></span>
       <div>
@@ -408,7 +381,6 @@
     </div>
   </main>
 
-  <!-- ==================== FOOTER ==================== -->
   <footer class="footer">
     <div class="footer-isi">
       <div>
@@ -436,7 +408,6 @@
     </div>
   </footer>
 
-  <!-- ==================== SCRIPT SINKRONISASI FILTER & URL ==================== -->
   <script>
     (function() {
       const form = document.querySelector('form.cari');
@@ -446,7 +417,6 @@
       const selectTamu = form?.querySelector('select[name="tamu"]');
       const selectKamar = form?.querySelector('select[name="kamar"]');
 
-      // Ambil nilai parameter query URL (?tujuan=...&masuk=...)
       const params = new URLSearchParams(window.location.search);
       const qTujuan = params.get('tujuan');
       const qMasuk = params.get('masuk');
@@ -454,19 +424,16 @@
       const qTamu = params.get('tamu');
       const qKamar = params.get('kamar');
 
-      // Isi nilai input form otomatis dari parameter URL
       if (qTujuan && selectTujuan) selectTujuan.value = qTujuan;
       if (qMasuk && inputMasuk) inputMasuk.value = qMasuk;
       if (qKeluar && inputKeluar) inputKeluar.value = qKeluar;
       if (qTamu && selectTamu) selectTamu.value = qTamu;
       if (qKamar && selectKamar) selectKamar.value = qKamar;
 
-      // Sinkronkan filter jika ada parameter tujuan di URL
       if (qTujuan && (!window.location.hash || window.location.hash === '#' || window.location.hash === '#semua')) {
         window.location.hash = '#' + qTujuan;
       }
 
-      // Sinkronkan dropdown saat chip / hash URL berubah
       function syncSelectFromHash() {
         const hash = window.location.hash.replace('#', '');
         if (selectTujuan) {
@@ -476,12 +443,10 @@
       window.addEventListener('hashchange', syncSelectFromHash);
       if (window.location.hash) syncSelectFromHash();
 
-      // Ubah filter langsung saat dropdown diganti
       selectTujuan?.addEventListener('change', function() {
         window.location.hash = this.value ? '#' + this.value : '#semua';
       });
 
-      // Submit form langsung mengarahkan ke hash target
       form?.addEventListener('submit', function() {
         const val = selectTujuan?.value;
         this.action = val ? 'hasil-pencarian.html#' + val : 'hasil-pencarian.html#semua';

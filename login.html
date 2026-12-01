@@ -7,36 +7,28 @@
   <link rel="stylesheet" href="login.css">
 </head>
 <body>
-
-  <!-- LATAR BELAKANG GAMBAR & OVERLAY -->
   <img class="foto-latar" src="destinasi/bali.jpg" alt="Latar Belakang">
   <div class="overlay-latar"></div>
 
-  <!--  KARTU AUTENTIKASI MASUK-->
   <main class="auth-wrapper">
     <div class="kartu auth-kartu">
       
-      <!-- Kepala Form -->
       <div class="auth-header">
         <h1>Masuk ke Akun</h1>
         <p class="sub">Selamat datang kembali! Masuk untuk kelola pesanan villa Anda.</p>
       </div>
 
-      <!-- Formulir Login -->
-      <form class="auth-form" action="profile.html">
-        <!-- Input E-mail -->
+      <form class="auth-form" id="formLogin">
         <label class="label-grup">
           <span class="label-teks">E-mail</span>
-          <input class="isian isian-timbul" type="email" placeholder="nama@email.com" required>
+          <input class="isian isian-timbul" id="email" type="email" placeholder="nama@email.com" required>
         </label>
 
-        <!-- Input Password -->
         <label class="label-grup">
           <span class="label-teks">Kata Sandi</span>
           <input class="isian isian-timbul" type="password" placeholder="Masukkan kata sandi" minlength="8" required>
         </label>
 
-        <!-- Opsi Ingat Saya & Lupa Sandi -->
         <div class="auth-opsi">
           <label class="cek">
             <input type="checkbox" name="ingat">
@@ -45,13 +37,13 @@
           <a class="lupa-sandi" href="#">Lupa kata sandi?</a>
         </div>
 
-        <!-- Tombol Masuk -->
         <button class="tombol tombol-timbul penuh" type="submit">Masuk</button>
       </form>
 
-      <!-- Navigasi ke Halaman Daftar -->
       <p class="auth-ganti">Belum punya akun? <a href="register.html">Daftar sekarang</a></p>
     </div>
   </main>
+
+  <script src="login.js"></script>
 </body>
 </html>

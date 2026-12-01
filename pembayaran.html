@@ -8,7 +8,6 @@
 </head>
 <body>
 
-  <!--  HEADER & NAVBAR  -->
   <header class="navbar">
     <a class="logo" href="index.html">nyamanin.com</a>
     <nav>
@@ -20,18 +19,15 @@
     </nav>
   </header>
 
-  <!--AREA PEMBAYARAN-->
   <main class="wadah" id="metode-bayar">
     <h1>Pilih metode pembayaranmu</h1>
 
     <form class="isi-samping">
-      <!-- Kolom Kiri: Pilihan Metode Pembayaran -->
       <section class="kartu">
         <h3>Pilih Metode Pembayaran</h3>
         <p class="sub">Semua metode terjamin aman &amp; terverifikasi langsung secara otomatis.</p>
 
         <div class="daftar-metode">
-          <!-- Mastercard -->
           <label class="metode">
             <input type="radio" name="metode">
             <span class="logo-metode"><img src="pembayaran/mastercard.jpg" alt="Logo Mastercard"></span>
@@ -41,7 +37,6 @@
             </span>
           </label>
 
-          <!-- Amazon Pay -->
           <label class="metode">
             <input type="radio" name="metode">
             <span class="logo-metode"><img src="pembayaran/amazon.jpg" alt="Logo Amazon Pay"></span>
@@ -51,7 +46,6 @@
             </span>
           </label>
 
-          <!-- Visa -->
           <label class="metode">
             <input type="radio" name="metode">
             <span class="logo-metode"><img src="pembayaran/visa.jpg" alt="Logo Visa"></span>
@@ -61,7 +55,6 @@
             </span>
           </label>
 
-          <!-- QRIS -->
           <label class="metode">
             <input type="radio" name="metode" checked>
             <span class="logo-metode"><img src="pembayaran/qris.jpg" alt="Logo QRIS"></span>
@@ -73,7 +66,6 @@
         </div>
       </section>
 
-      <!-- Kolom Kanan: Ringkasan Booking & Tagihan -->
       <div>
         <aside class="kartu ringkasan">
           <img src="imghp/gambar4.jpg" alt="Villa">
@@ -98,16 +90,12 @@
           <div class="total"><span>Total Tagihan</span><strong>Rp 6.350.000</strong></div>
         </aside>
 
-        <!-- Tombol Bayar & Uji Tampilan -->
         <a class="tombol penuh bayar" href="#berhasil">Bayar</a>
         <p class="sub demo">Untuk uji tampilan: <a href="#gagal">lihat modal pembayaran gagal</a></p>
       </div>
     </form>
   </main>
 
-  <!--MODAL POPUP HASIL TRANSAKSI-->
-
-  <!-- 1. Modal Pembayaran Berhasil -->
   <div class="modal" id="berhasil" role="dialog" aria-modal="true" aria-labelledby="judul-berhasil">
     <a class="modal-latar" href="#metode-bayar" aria-label="Tutup"></a>
     <div class="modal-kotak">
@@ -129,7 +117,6 @@
     </div>
   </div>
 
-  <!-- 2. Modal Pembayaran Gagal -->
   <div class="modal" id="gagal" role="dialog" aria-modal="true" aria-labelledby="judul-gagal">
     <a class="modal-latar" href="#metode-bayar" aria-label="Tutup"></a>
     <div class="modal-kotak">
@@ -151,7 +138,6 @@
     </div>
   </div>
 
-  <!--FOOTER-->
   <footer class="footer">
     <div class="footer-isi">
       <div>

@@ -58,7 +58,7 @@ h3 {
 .wadah {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 48px 24px;
+  padding: 40px 24px;
 }
 .sub {
   color:var(--redup);
@@ -214,7 +214,7 @@ h3 {
   transition: .3s;
 }
 .kartu-villa:hover {
-  transform:translateY(-4px);
+  transform: scale(0.96);
   box-shadow: 0 14px 30px rgba(0,63,81,.14);
 }
 .foto-villa {
@@ -355,7 +355,6 @@ h3 {
   padding: 10px 24px;
   border-radius: 999px;
   cursor:pointer;
-  transition:background .2s;
 }
 .kolom + .kolom::before {
   content: "";
@@ -446,29 +445,9 @@ h3 {
   height: 100%;
 }
 .slider-otomatis {
-  --lama: 7s;
+  --lama: 4s;
 }
-.slider-otomatis .slide {
-  animation:pudar4 calc(4*var(--lama)) infinite;
-  animation-delay:calc(var(--k)*var(--lama));
-}
-.slider-otomatis.n3 .slide {
-  animation-name:pudar3;
-  animation-duration:calc(3*var(--lama));
-}
-.slider-otomatis .slide img {
-  animation:zoom calc(4*var(--lama)) infinite;
-  animation-delay:calc(var(--k)*var(--lama));
-}
-.slider-otomatis.n3 .slide img {
-  animation-duration:calc(3*var(--lama));
-}
-.slider-otomatis .slide.aktif,.slider-otomatis .slide.aktif img {
-  animation-delay:-1s;
-}
-.slider-otomatis:hover *,.slider-otomatis:focus-within * {
-  animation-play-state:paused;
-}
+
 @keyframes pudar4 {
   0% {
   opacity: 0;
